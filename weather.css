@@ -1,0 +1,103 @@
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+  }
+
+  body {
+    background: linear-gradient(135deg, #74ebd5, #acb6e5);
+    min-height: 100vh;
+  }
+
+  nav {
+    background: #222;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .search-box {
+    position: relative;
+    display: flex;
+    gap: 8px;
+  }
+
+  input {
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    width: 200px;
+  }
+
+  button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #45a049;
+  }
+
+  /* dropdown */
+  .dropdown {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 200px;
+    background: white;
+    color: black;
+    border-radius: 5px;
+    display: none;
+    max-height: 180px;
+    overflow-y: auto;
+    z-index: 10;
+  }
+
+  .dropdown div {
+    padding: 10px;
+    cursor: pointer;
+  }
+
+  .dropdown div:hover {
+    background: #eee;
+  }
+
+  /* card */
+  .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+  }
+
+  .card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  }
+
+  .city {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+
+  .temp {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 10px 0;
+  }
+
+  .info {
+    color: #555;
+  }
